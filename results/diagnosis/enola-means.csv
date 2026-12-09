@@ -1,0 +1,9 @@
+Comparison,Layout,Policy,Selector,Runs,Mean batches,Mean M,Mean modeled fidelity
+Layout reuse,Default,Dynamic,Original,5,,758.8,0.17141223123563332
+Layout reuse,Default,Return,Original,5,,777.2,0.16699172246519664
+Layout reuse,NAKO,Dynamic,Original,5,,553,0.18790803686282373
+Layout reuse,NAKO,Return,Original,5,,160,0.23517820968795167
+Batch selection,Default,Return,Original,5,34,777.2,0.16699172246519664
+Batch selection,Default,Return,Minimum batches,5,32.8,754.4,0.1699126207314472
+Batch selection,NAKO,Return,Original,5,20,160,0.23517820968795167
+Batch selection,NAKO,Return,Minimum batches,5,20,160,0.2351860492398667

@@ -1,0 +1,21 @@
+ID,Compiler,Sample,Mapping,R,T,M,R ref,T ref,M ref
+G-000,Enola,0,Default,16,15,778,16,12,18
+G-000,Enola,0,Reference,16,15,636,16,12,18
+G-000,OLSQ-DPQA,0,Default,35,33,33,16,12,18
+G-000,OLSQ-DPQA,0,Reference,37,34,35,16,12,18
+G-001,Enola,1,Default,16,15,755,16,12,18
+G-001,Enola,1,Reference,16,15,488,16,12,18
+G-001,OLSQ-DPQA,1,Default,49,44,45,16,12,18
+G-001,OLSQ-DPQA,1,Reference,36,32,32,16,12,18
+G-002,Enola,2,Default,16,15,769,16,12,18
+G-002,Enola,2,Reference,16,15,618,16,12,18
+G-002,OLSQ-DPQA,2,Default,47,45,46,16,12,18
+G-002,OLSQ-DPQA,2,Reference,31,30,30,16,12,18
+G-003,Enola,3,Default,16,15,776,16,12,18
+G-003,Enola,3,Reference,16,15,466,16,12,18
+G-003,OLSQ-DPQA,3,Default,52,50,50,16,12,18
+G-003,OLSQ-DPQA,3,Reference,34,33,33,16,12,18
+G-004,Enola,4,Default,16,15,716,16,12,18
+G-004,Enola,4,Reference,16,15,557,16,12,18
+G-004,OLSQ-DPQA,4,Default,37,35,35,16,12,18
+G-004,OLSQ-DPQA,4,Reference,30,28,28,16,12,18

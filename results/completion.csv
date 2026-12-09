@@ -1,0 +1,17 @@
+Experiment,Factor,Compiler,Runs,Completed,Timeouts,Completion
+A,Circuit depth,Enola,25,25,0,1.0
+A,Circuit depth,OLSQ-DPQA,25,25,0,1.0
+B,Qubit count,Enola,25,25,0,1.0
+B,Qubit count,OLSQ-DPQA,25,25,0,1.0
+C,Interaction load,Enola,30,30,0,1.0
+C,Interaction load,OLSQ-DPQA,30,30,0,1.0
+D,Primitive composition,Enola,90,90,0,1.0
+D,Primitive composition,OLSQ-DPQA,90,90,0,1.0
+E,Resource and density sweeps,Enola,120,120,0,1.0
+E,Resource and density sweeps,OLSQ-DPQA,120,120,0,1.0
+F,Eight-qubit constructions,Enola,4,4,0,1.0
+F,Eight-qubit constructions,OLSQ-DPQA,4,4,0,1.0
+G,Initial layouts,Enola,10,10,0,1.0
+G,Initial layouts,OLSQ-DPQA,10,10,0,1.0
+I,Grid capacity,Enola,20,20,0,1.0
+I,Grid capacity,OLSQ-DPQA,20,8,12,0.4

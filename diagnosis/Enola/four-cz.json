@@ -1,0 +1,1140 @@
+[
+  {
+    "layout": "A",
+    "initial_xy_by_qubit": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pairs": [
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "placement_score": 9.365746312736945,
+    "minimum_batches": 4,
+    "R": 1,
+    "T": 0,
+    "M": 16,
+    "modeled_duration_ms": 1.0006057662636316,
+    "instructions": [
+      {
+        "type": "Init",
+        "modeled_duration_us": 24,
+        "slm_qubit_idx": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "slm_qubit_xys": [
+          [
+            19,
+            30
+          ],
+          [
+            38,
+            15
+          ],
+          [
+            38,
+            30
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            76,
+            15
+          ]
+        ]
+      },
+      {
+        "type": "Rydberg",
+        "modeled_duration_us": 0.36,
+        "gates": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0
+        ],
+        "col_xs": [
+          0
+        ],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          30
+        ],
+        "pickup_qs": [
+          6
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 30,
+            "end": 28,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 0,
+            "end": -2,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 169.49121725703878,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 28,
+            "end": 17,
+            "shift": -11
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": -2,
+            "end": 77,
+            "shift": 79
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 77,
+            "end": 80,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 17,
+            "end": 15,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          15
+        ],
+        "dropoff_qs": [
+          6
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0
+        ],
+        "col_xs": [
+          80
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          2
+        ],
+        "col_xs": [
+          38
+        ],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          30
+        ],
+        "pickup_qs": [
+          2
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 30,
+            "end": 28,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 2,
+            "begin": 38,
+            "end": 36,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 112.81521496355325,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 28,
+            "end": 62,
+            "shift": 34
+          }
+        ],
+        "cols": [
+          {
+            "id": 2,
+            "begin": 36,
+            "end": 1,
+            "shift": -35
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 2,
+            "begin": 1,
+            "end": 4,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 62,
+            "end": 60,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          60
+        ],
+        "dropoff_qs": [
+          2
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          2
+        ],
+        "col_xs": [
+          4
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          1
+        ],
+        "col_xs": [
+          19
+        ],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          30
+        ],
+        "pickup_qs": [
+          0
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 30,
+            "end": 28,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 19,
+            "end": 17,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 89.44271909999159,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 28,
+            "end": 17,
+            "shift": -11
+          }
+        ],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 17,
+            "end": 39,
+            "shift": 22
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 39,
+            "end": 42,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 17,
+            "end": 15,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          15
+        ],
+        "dropoff_qs": [
+          0
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          1
+        ],
+        "col_xs": [
+          42
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          1
+        ],
+        "col_xs": [
+          19
+        ],
+        "row_idx": [
+          1
+        ],
+        "row_ys": [
+          15
+        ],
+        "pickup_qs": [
+          4
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 1,
+            "begin": 15,
+            "end": 13,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 19,
+            "end": 17,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 76.27700713964738,
+        "rows": [
+          {
+            "id": 1,
+            "begin": 13,
+            "end": 17,
+            "shift": 4
+          }
+        ],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 17,
+            "end": 1,
+            "shift": -16
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 1,
+            "begin": 1,
+            "end": 4,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 1,
+            "begin": 17,
+            "end": 15,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          1
+        ],
+        "row_ys": [
+          15
+        ],
+        "dropoff_qs": [
+          4
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          1
+        ],
+        "col_xs": [
+          4
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Rydberg",
+        "modeled_duration_us": 0.36,
+        "gates": [
+          {
+            "id": 0,
+            "q0": 6,
+            "q1": 7
+          },
+          {
+            "id": 1,
+            "q0": 2,
+            "q1": 3
+          },
+          {
+            "id": 2,
+            "q0": 0,
+            "q1": 1
+          },
+          {
+            "id": 3,
+            "q0": 4,
+            "q1": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "layout": "B",
+    "initial_xy_by_qubit": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "pairs": [
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "placement_score": 9.81913190966076,
+    "minimum_batches": 2,
+    "R": 1,
+    "T": 0,
+    "M": 14,
+    "modeled_duration_ms": 0.7536711976233305,
+    "instructions": [
+      {
+        "type": "Init",
+        "modeled_duration_us": 24,
+        "slm_qubit_idx": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "slm_qubit_xys": [
+          [
+            0,
+            60
+          ],
+          [
+            57,
+            45
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            19,
+            45
+          ],
+          [
+            0,
+            45
+          ],
+          [
+            57,
+            0
+          ],
+          [
+            38,
+            60
+          ],
+          [
+            57,
+            60
+          ]
+        ]
+      },
+      {
+        "type": "Rydberg",
+        "modeled_duration_us": 0.36,
+        "gates": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0
+        ],
+        "col_xs": [
+          0
+        ],
+        "row_idx": [
+          3
+        ],
+        "row_ys": [
+          45
+        ],
+        "pickup_qs": [
+          4
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 3,
+            "begin": 45,
+            "end": 43,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 0,
+            "end": -2,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [],
+        "cols": [
+          {
+            "id": 0,
+            "begin": -2,
+            "end": 0,
+            "shift": 2
+          }
+        ]
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          4
+        ],
+        "row_ys": [
+          60
+        ],
+        "pickup_qs": [
+          0
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 4,
+            "begin": 60,
+            "end": 58,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 0,
+            "end": -2,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 147.7097891751993,
+        "rows": [
+          {
+            "id": 3,
+            "begin": 43,
+            "end": 2,
+            "shift": -41
+          },
+          {
+            "id": 4,
+            "begin": 58,
+            "end": 47,
+            "shift": -11
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": -2,
+            "end": 58,
+            "shift": 60
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 58,
+            "end": 61,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 3,
+            "begin": 2,
+            "end": 0,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          3
+        ],
+        "row_ys": [
+          0
+        ],
+        "dropoff_qs": [
+          4
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 4,
+            "begin": 47,
+            "end": 45,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          4
+        ],
+        "row_ys": [
+          45
+        ],
+        "dropoff_qs": [
+          0
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0
+        ],
+        "col_xs": [
+          61
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0
+        ],
+        "col_xs": [
+          0
+        ],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          30
+        ],
+        "pickup_qs": [
+          2
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 30,
+            "end": 28,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 0,
+            "end": -2,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Activate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          2
+        ],
+        "col_xs": [
+          38
+        ],
+        "row_idx": [
+          4
+        ],
+        "row_ys": [
+          60
+        ],
+        "pickup_qs": [
+          6
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 4,
+            "begin": 60,
+            "end": 58,
+            "shift": -2
+          }
+        ],
+        "cols": [
+          {
+            "id": 2,
+            "begin": 38,
+            "end": 36,
+            "shift": -2
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 89.44271909999159,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 28,
+            "end": 47,
+            "shift": 19
+          },
+          {
+            "id": 4,
+            "begin": 58,
+            "end": 62,
+            "shift": 4
+          }
+        ],
+        "cols": [
+          {
+            "id": 0,
+            "begin": -2,
+            "end": 20,
+            "shift": 22
+          },
+          {
+            "id": 2,
+            "begin": 36,
+            "end": 58,
+            "shift": 22
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 0,
+            "begin": 20,
+            "end": 23,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 2,
+            "begin": 47,
+            "end": 45,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          2
+        ],
+        "row_ys": [
+          45
+        ],
+        "dropoff_qs": [
+          2
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 33.028912953790815,
+        "rows": [],
+        "cols": [
+          {
+            "id": 2,
+            "begin": 58,
+            "end": 61,
+            "shift": 3
+          }
+        ]
+      },
+      {
+        "type": "Move",
+        "modeled_duration_us": 26.967994498529684,
+        "rows": [
+          {
+            "id": 4,
+            "begin": 62,
+            "end": 60,
+            "shift": -2
+          }
+        ],
+        "cols": []
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [],
+        "col_xs": [],
+        "row_idx": [
+          4
+        ],
+        "row_ys": [
+          60
+        ],
+        "dropoff_qs": [
+          6
+        ]
+      },
+      {
+        "type": "Deactivate",
+        "modeled_duration_us": 15,
+        "col_idx": [
+          0,
+          2
+        ],
+        "col_xs": [
+          23,
+          61
+        ],
+        "row_idx": [],
+        "row_ys": [],
+        "dropoff_qs": []
+      },
+      {
+        "type": "Rydberg",
+        "modeled_duration_us": 0.36,
+        "gates": [
+          {
+            "id": 0,
+            "q0": 4,
+            "q1": 5
+          },
+          {
+            "id": 1,
+            "q0": 0,
+            "q1": 1
+          },
+          {
+            "id": 2,
+            "q0": 2,
+            "q1": 3
+          },
+          {
+            "id": 3,
+            "q0": 6,
+            "q1": 7
+          }
+        ]
+      }
+    ]
+  }
+]

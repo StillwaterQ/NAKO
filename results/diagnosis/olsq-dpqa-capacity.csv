@@ -1,0 +1,13 @@
+ID,Status,Qubits,Sites,Ready CZ,Minimum CZ per state,Minimum CZ over two steps,Capacity excludes two steps,Completed batches,Failed two-step queries after last progress
+I-000,timeout,20,16,8,4,8,No,1,7693
+I-001,timeout,20,16,8,4,8,No,1,8893
+I-002,timeout,20,16,8,4,8,No,1,8309
+I-003,timeout,20,16,8,4,8,No,1,8668
+I-004,timeout,20,16,6,4,8,Yes,3,7529
+I-005,timeout,20,20,6,0,0,No,2,7042
+I-006,timeout,20,20,8,0,0,No,1,6465
+I-007,timeout,20,20,4,0,0,No,16,6704
+I-008,timeout,20,20,8,0,0,No,1,5597
+I-009,timeout,20,20,2,0,0,No,25,5941
+I-011,timeout,20,24,4,0,0,No,16,6381
+I-013,timeout,20,24,5,0,0,No,3,6260

@@ -1,0 +1,10 @@
+ID,Construction,Pulses before query,Ready CZ,Required CZ in one step,Result
+F-000,All-111,4,2,2,UNSAT
+F-000,All-111,4,2,1,SAT
+F-001,One-223,3,4,4,UNSAT
+F-001,One-223,3,4,3,UNSAT
+F-001,One-223,3,4,2,SAT
+F-002,Mixed,14,2,2,UNSAT
+F-002,Mixed,14,2,1,SAT
+F-003,Consecutive-223,14,2,2,UNSAT
+F-003,Consecutive-223,14,2,1,SAT

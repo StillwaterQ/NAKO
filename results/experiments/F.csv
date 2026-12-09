@@ -1,0 +1,9 @@
+ID,Compiler,Sample,Sweep,R,T,M,R ref,T ref,M ref
+F-000,Enola,0,All-111,4,3,83,4,3,3
+F-000,OLSQ-DPQA,0,All-111,6,5,5,4,3,3
+F-001,Enola,0,One-223,3,2,53,3,2,3
+F-001,OLSQ-DPQA,0,One-223,5,4,4,3,2,3
+F-002,Enola,0,Mixed,6,5,109,6,5,7
+F-002,OLSQ-DPQA,0,Mixed,16,15,15,6,5,7
+F-003,Enola,0,Consecutive-223,7,6,154,7,6,9
+F-003,OLSQ-DPQA,0,Consecutive-223,16,15,15,7,6,9
